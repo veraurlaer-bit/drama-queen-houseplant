@@ -7,7 +7,7 @@ Standard library only; nothing is read from outside the repo.
 
 from pathlib import Path
 
-LINE = "Day nine of the drought: I have drafted my will, left the pot to the cactus, and told the fern you watered me only out of guilt."
+LINE = "I have drafted my will, left this pot to the cactus, and instructed the fern to tell the neighbours you only ever watered me out of guilt."
 
 OUTPUT = Path("/output/entry.txt")
 
